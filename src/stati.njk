@@ -1,0 +1,9 @@
+---
+layout: base.njk
+title: "Все статьи"
+description: "Все статьи VPN Журнала о VPN, Happ, Telegram-ботах и настройке на iPhone, Android и ПК."
+---
+<div class="wrap">
+  <h1 class="page-h">Все статьи</h1>
+  <div class="cards">{% for item in collections.articles %}{% include "card.njk" %}{% endfor %}</div>
+</div>

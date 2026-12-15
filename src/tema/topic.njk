@@ -1,0 +1,17 @@
+---
+layout: base.njk
+pagination:
+  data: rubrics
+  size: 1
+  alias: key
+permalink: "/tema/{{ key }}/"
+eleventyComputed:
+  title: "{{ rubrics[key].title }}"
+  description: "{{ rubrics[key].description }}"
+---
+<div class="wrap">
+  <nav class="crumbs"><a href="/">Главная</a> / <a href="/tema/">Темы</a></nav>
+  <h1 class="page-h">{{ rubrics[key].title }}</h1>
+  <p class="lead">{{ rubrics[key].description }}</p>
+  <div class="cards">{% for item in collections.articles | byTopic(key) %}{% include "card.njk" %}{% endfor %}</div>
+</div>

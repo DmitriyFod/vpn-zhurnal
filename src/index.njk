@@ -1,0 +1,40 @@
+---
+layout: base.njk
+title: "VPN Журнал — VPN, Happ и Telegram-боты простыми словами"
+description: "Понятные инструкции по VPN для России в 2026 году: ключи для Happ, VPN-боты в Telegram, настройка на iPhone, Android и ПК, сравнение платных и бесплатных VPN."
+---
+<section class="hero">
+  <div class="wrap hero__in">
+    <div>
+      <p class="hero__kicker">инструкции и разборы · 2026</p>
+      <h1>VPN без сложных слов</h1>
+      <p class="hero__sub">Как выбрать VPN, где взять рабочий ключ для Happ и как подключиться через Telegram-бота. Пошагово, с ответами на ошибки.</p>
+      <div class="hero__btns"><a class="btn btn--big" href="/stati/">Читать статьи</a><a class="btn btn--ghost" href="/happ-klyuchi/">Ключи для Happ →</a></div>
+    </div>
+    <div class="hero__stats">
+      <div><b>{{ collections.articles.length }}</b><span>статей</span></div>
+      <div><b>{{ rubrics | dictsort | length }}</b><span>тем</span></div>
+      <div><b>{{ collections.articles | totalMinutes }}</b><span>минут чтения</span></div>
+    </div>
+  </div>
+</section>
+<div class="wrap">
+  <section class="block">
+    <div class="block__head"><h2>Свежее</h2><a href="/stati/">Все статьи →</a></div>
+    <div class="cards">{% for item in collections.articles | head(9) %}{% include "card.njk" %}{% endfor %}</div>
+  </section>
+  <section class="block">
+    <div class="block__head"><h2>Темы</h2><a href="/tema/">Все темы →</a></div>
+    <div class="chips">{% for key, r in rubrics %}<a class="chip" href="/tema/{{ key }}/">#{{ r.name }} <i>{{ collections.articles | byTopic(key) | length }}</i></a>{% endfor %}</div>
+  </section>
+  {% include "promo.njk" %}
+  <section class="block">
+    <div class="block__head"><h2>С чего начать</h2></div>
+    <ol class="start">
+      <li><a href="/vpn-dlya-rossii/">VPN для России в 2026: что работает</a></li>
+      <li><a href="/happ-klyuchi/">Ключи для Happ: где взять рабочий ключ</a></li>
+      <li><a href="/vpn-bot-telegram/">VPN-бот в Telegram: как это устроено</a></li>
+      <li><a href="/luchshij-vpn/">Лучший VPN 2026: как выбрать</a></li>
+    </ol>
+  </section>
+</div>

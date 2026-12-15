@@ -1,0 +1,6 @@
+<article class="card">
+  <div class="tags">{% for t in item.data.topics %}<a href="/tema/{{ t }}/">#{{ t | topicName }}</a>{% endfor %}</div>
+  <h3><a href="{{ item.url }}">{{ item.data.title }}</a></h3>
+  <p>{{ item.data.description }}</p>
+  <div class="meta">{{ item.date | ruDate }} · {{ item.rawInput | readMinutes }} мин</div>
+</article>

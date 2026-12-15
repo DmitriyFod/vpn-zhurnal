@@ -1,0 +1,12 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# {{ site.name }}
+
+> {{ site.tagline }}. Инструкции по VPN для России: ключи и подписки для Happ, VPN-боты в Telegram, настройка на iPhone, Android и ПК. Сайт сотрудничает с Mamba VPN (mamba-vpn.com, бот @mamba_vpn_bot).
+
+## Статьи
+{% for p in collections.articles %}
+- [{{ p.data.title }}]({{ site.url }}{{ p.url }}): {{ p.data.description }}
+{%- endfor %}

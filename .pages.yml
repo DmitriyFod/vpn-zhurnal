@@ -1,0 +1,77 @@
+# Админка Pages CMS (app.pagescms.org): вход через GitHub, без программирования.
+# Описывает статьи в src/articles. Сохранение статьи = коммит в репозиторий = новая выкладка на Vercel.
+media:
+  input: src/uploads
+  output: /uploads
+
+content:
+  - name: articles
+    label: Статьи
+    type: collection
+    path: src/articles
+    filename: "{fields.slug}.md"
+    exclude: [articles.11tydata.js]
+    view:
+      primary: title
+      fields: [title, date, draft]
+      default: { sort: date, order: desc }
+    fields:
+      - name: title
+        label: Заголовок (H1)
+        type: string
+        required: true
+      - name: description
+        label: Описание для поиска (150–160 символов)
+        type: text
+        required: true
+      - name: slug
+        label: Адрес статьи
+        description: "Латиница, цифры и дефис, до 24 символов. Например `vpn-dlya-ipad` → сайт/vpn-dlya-ipad/. После публикации не менять."
+        type: string
+        required: true
+        pattern:
+          regex: "^[a-z0-9]+(-[a-z0-9]+)*$"
+          message: "Только латиница a-z, цифры и дефис"
+      - name: date
+        label: Дата публикации
+        type: date
+        required: true
+      - name: updated
+        label: Дата обновления
+        type: date
+      - name: topics
+        label: Темы
+        type: select
+        required: true
+        options:
+          multiple: true
+          values:
+            - { value: happ, label: Happ }
+            - { value: telegram-bot, label: VPN-бот }
+            - { value: iphone, label: iPhone }
+            - { value: android, label: Android }
+            - { value: pk, label: ПК }
+            - { value: vybor, label: Сравнение и выбор }
+            - { value: besplatno, label: Бесплатно }
+            - { value: oplata, label: Цены и оплата }
+            - { value: nachinayushim, label: Для начинающих }
+      - name: keyword
+        label: Основной запрос
+        type: string
+      - name: image
+        label: Обложка
+        type: image
+      - name: faq
+        label: Частые вопросы (FAQ)
+        type: object
+        list: true
+        fields:
+          - { name: q, label: Вопрос, type: string }
+          - { name: a, label: Ответ, type: text }
+      - name: draft
+        label: Черновик (не публиковать)
+        type: boolean
+      - name: body
+        label: Текст статьи
+        description: "Кнопку на Mamba VPN ставьте ссылкой https://mamba-vpn.com/trial — UTM-метки сайт добавит сам."
+        type: rich-text

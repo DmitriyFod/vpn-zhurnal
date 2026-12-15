@@ -1,0 +1,12 @@
+---
+layout: base.njk
+title: "Темы"
+description: "Рубрики VPN Журнала: Happ, VPN-боты, iPhone, Android, ПК, выбор и оплата VPN."
+permalink: /tema/
+---
+<div class="wrap">
+  <h1 class="page-h">Темы</h1>
+  <div class="topics">{% for key, r in rubrics %}
+    <a class="topic" href="/tema/{{ key }}/"><b>#{{ r.name }}</b><span>{{ r.title }}</span><i>{{ collections.articles | byTopic(key) | length }} статей</i></a>
+  {% endfor %}</div>
+</div>

@@ -1,0 +1,58 @@
+---
+layout: base.njk
+---
+{% set body = content | withHeadingIds %}
+{% set items = body | toc %}
+{% set tf = topics[0] if (topics and topics.length) else "" %}
+<script type="application/ld+json">{{ {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": title,
+  "description": description,
+  "datePublished": page.date | isoDate,
+  "dateModified": (updated or page.date) | isoDate,
+  "inLanguage": "ru",
+  "mainEntityOfPage": site.url + page.url,
+  "author": { "@type": "Organization", "name": site.name, "url": site.url },
+  "publisher": { "@type": "Organization", "name": site.name, "url": site.url }
+} | json | safe }}</script>
+{% if faq and faq.length %}{% set fq = [] %}{% for f in faq %}{% set fq = (fq.push({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } }), fq) %}{% endfor %}
+<script type="application/ld+json">{{ { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": fq } | json | safe }}</script>{% endif %}
+<script type="application/ld+json">{{ { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+  { "@type": "ListItem", "position": 1, "name": "Главная", "item": site.url + "/" },
+  { "@type": "ListItem", "position": 2, "name": rubrics[tf].title if tf else "Статьи", "item": site.url + ("/tema/" + tf + "/" if tf else "/stati/") },
+  { "@type": "ListItem", "position": 3, "name": title }
+] } | json | safe }}</script>
+<div class="wrap article-grid">
+  <article class="post">
+    <nav class="crumbs"><a href="/">Главная</a> / {% if topics and topics.length %}<a href="/tema/{{ topics[0] }}/">{{ topics[0] | topicName }}</a>{% else %}<a href="/stati/">Статьи</a>{% endif %}</nav>
+    <div class="tags">{% for t in topics %}<a href="/tema/{{ t }}/">#{{ t | topicName }}</a>{% endfor %}</div>
+    <h1>{{ title }}</h1>
+    <div class="meta">{% if updated %}Обновлено {{ updated | ruDate }}{% else %}{{ page.date | ruDate }}{% endif %} · {{ content | readMinutes }} мин чтения</div>
+    {% if image %}<img class="cover" src="{{ image }}" alt="{{ title }}">{% endif %}
+    {% if items.length > 2 %}
+    <details class="toc" open><summary>Содержание</summary><ol>{% for i in items %}<li><a href="#{{ i.id }}">{{ i.text }}</a></li>{% endfor %}</ol></details>
+    {% endif %}
+    <div class="prose">{{ body | safe }}</div>
+    {% if faq and faq.length %}
+    <section class="faq"><h2 id="voprosy">Частые вопросы</h2>
+      {% for f in faq %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}
+    </section>
+    {% endif %}
+    {% include "promo.njk" %}
+    {% set rel = collections.articles | related(page.url, topics) %}
+    {% if rel.length %}
+    <section class="rel"><h2 class="rel__h">Читайте также</h2>
+      <div class="cards cards--2">{% for item in rel %}{% include "card.njk" %}{% endfor %}</div>
+    </section>
+    {% endif %}
+  </article>
+  <aside class="side">
+    <div class="side__box">
+      <div class="side__k">Пробный период</div>
+      <div class="side__v">{{ site.partner.trialText }}</div>
+      <p>Mamba VPN: ключ для Happ приходит в Telegram-боте {{ site.partner.bot }}.</p>
+      <a class="btn" href="https://mamba-vpn.com/trial">3 дня за 10 ₽</a>
+    </div>
+  </aside>
+</div>

@@ -1,0 +1,21 @@
+{
+  "name": "vpn-zhurnal",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "eleventy",
+    "dev": "eleventy --serve",
+    "check": "npm run build && python3 scripts/utm_mamba.py _site vpn-zhurnal.vercel.app vpn-zhurnal zhurnal vc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.8"
+  },
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}
