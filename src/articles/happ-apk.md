@@ -46,4 +46,4 @@ faq:
 
 Без подписки Happ не подключится. Добавьте ключ по инструкции [«Как добавить ключ в Happ»](/happ-kak-dobavit-klyuch/). Для телевизора есть отдельная статья — [«Happ на Android TV»](/happ-android-tv/).
 
-Mamba VPN присылает подписку для Happ в Telegram-боте @mamba_vpn_bot: [3 дня за 10 ₽](https://mamba-vpn.com/trial), до 10 устройств на одну подписку.
+Mamba VPN присылает подписку для Happ в Telegram-боте @mamba_vpn_bot: [3 дня за 10 ₽](https://mamba-res.com/trial), до 10 устройств на одну подписку.

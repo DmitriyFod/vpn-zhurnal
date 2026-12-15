@@ -44,4 +44,4 @@ Happ на Mac ставится из App Store или с официального
 
 ## Подписка для Mac
 
-Mamba VPN работает через Happ и выдаёт подписку в Telegram-боте @mamba_vpn_bot. [Пробный период — 3 дня за 10 ₽](https://mamba-vpn.com/trial). Как ставить на Windows — в статье [«Happ на ПК»](/happ-na-pk/).
+Mamba VPN работает через Happ и выдаёт подписку в Telegram-боте @mamba_vpn_bot. [Пробный период — 3 дня за 10 ₽](https://mamba-res.com/trial). Как ставить на Windows — в статье [«Happ на ПК»](/happ-na-pk/).

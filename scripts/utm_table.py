@@ -2,13 +2,13 @@
 Запуск: python3 scripts/utm_table.py _site vpn-zhurnal.vercel.app > utm.tsv"""
 import os, re, sys, html
 root, host = sys.argv[1], sys.argv[2]
-print('\t'.join(['Тип', 'Сайт', 'Где', 'Страница', 'Метка', 'Ссылка кнопок', 'Ссылка на mamba-vpn.com с UTM']))
+print('\t'.join(['Тип', 'Сайт', 'Где', 'Страница', 'Метка', 'Ссылка кнопок', 'Ссылка на mamba-res.com с UTM']))
 for d, _, fs in sorted(os.walk(root)):
     for f in sorted(fs):
         if f != 'index.html':
             continue
         src = open(os.path.join(d, f), encoding='utf-8').read()
-        m = re.search(r'href="(https://mamba-vpn\.com/trial\?[^"]+)"', src)
+        m = re.search(r'href="(https://mamba-res\.com/trial\?[^"]+)"', src)
         if not m:
             continue
         trial = html.unescape(m.group(1))

@@ -48,4 +48,4 @@ faq:
 
 ## Mamba VPN по чек-листу
 
-VLESS с REALITY, xHTTP и gRPC; 140+ серверов; пробный период 3 дня за 10 ₽; цены на сайте; поддержка @mambavpnsupport; клиент Happ из официальных магазинов; сайт mamba-vpn.com. [Проверить самому](https://mamba-vpn.com/trial).
+VLESS с REALITY, xHTTP и gRPC; 140+ серверов; пробный период 3 дня за 10 ₽; цены на сайте; поддержка @mambavpnsupport; клиент Happ из официальных магазинов; сайт mamba-res.com. [Проверить самому](https://mamba-res.com/trial).

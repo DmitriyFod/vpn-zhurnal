@@ -43,4 +43,4 @@ faq:
 
 ## После установки
 
-Нужна подписка. Mamba VPN выдаёт её в Telegram-боте @mamba_vpn_bot: [3 дня за 10 ₽](https://mamba-vpn.com/trial). Как подключиться — [пошаговая инструкция](/kak-podklyuchit-vpn-bot/).
+Нужна подписка. Mamba VPN выдаёт её в Telegram-боте @mamba_vpn_bot: [3 дня за 10 ₽](https://mamba-res.com/trial). Как подключиться — [пошаговая инструкция](/kak-podklyuchit-vpn-bot/).

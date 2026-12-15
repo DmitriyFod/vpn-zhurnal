@@ -41,4 +41,4 @@ faq:
 
 ## Mamba VPN
 
-Подписка Mamba VPN: 140+ серверов в 20+ странах, до 10 устройств, VLESS с REALITY, xHTTP и gRPC. [Пробный период — 3 дня за 10 ₽](https://mamba-vpn.com/trial), затем 249 ₽ в месяц.
+Подписка Mamba VPN: 140+ серверов в 20+ странах, до 10 устройств, VLESS с REALITY, xHTTP и gRPC. [Пробный период — 3 дня за 10 ₽](https://mamba-res.com/trial), затем 249 ₽ в месяц.

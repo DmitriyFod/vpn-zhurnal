@@ -46,4 +46,4 @@ faq:
 
 ## Выбор редакции для iPhone
 
-Mamba VPN работает через Happ: подписка приходит в боте @mamba_vpn_bot, VLESS с REALITY, xHTTP и gRPC, 140+ серверов, до 10 устройств. [Попробовать 3 дня за 10 ₽](https://mamba-vpn.com/trial). Если хотите сначала попробовать бесплатно — читайте [«Бесплатный VPN для iPhone»](/besplatnyj-vpn-iphone/).
+Mamba VPN работает через Happ: подписка приходит в боте @mamba_vpn_bot, VLESS с REALITY, xHTTP и gRPC, 140+ серверов, до 10 устройств. [Попробовать 3 дня за 10 ₽](https://mamba-res.com/trial). Если хотите сначала попробовать бесплатно — читайте [«Бесплатный VPN для iPhone»](/besplatnyj-vpn-iphone/).

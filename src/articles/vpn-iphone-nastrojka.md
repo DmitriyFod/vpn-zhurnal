@@ -51,4 +51,4 @@ faq:
 
 ## Подписка для iPhone
 
-Mamba VPN — подписка для Happ в боте @mamba_vpn_bot, [3 дня за 10 ₽](https://mamba-vpn.com/trial). Если что-то не работает — [«VPN на iPhone не работает»](/vpn-iphone-ne-rabotaet/).
+Mamba VPN — подписка для Happ в боте @mamba_vpn_bot, [3 дня за 10 ₽](https://mamba-res.com/trial). Если что-то не работает — [«VPN на iPhone не работает»](/vpn-iphone-ne-rabotaet/).

@@ -51,4 +51,4 @@ faq:
 
 ## Выбор редакции
 
-Mamba VPN: VLESS с REALITY, xHTTP и gRPC, 140+ серверов в 20+ странах, до 10 устройств, подписка в боте @mamba_vpn_bot. [Пробный период — 3 дня за 10 ₽](https://mamba-vpn.com/trial).
+Mamba VPN: VLESS с REALITY, xHTTP и gRPC, 140+ серверов в 20+ странах, до 10 устройств, подписка в боте @mamba_vpn_bot. [Пробный период — 3 дня за 10 ₽](https://mamba-res.com/trial).

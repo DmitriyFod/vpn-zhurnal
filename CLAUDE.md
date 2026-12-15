@@ -30,14 +30,14 @@ faq:                             # необязательно, попадает 
 
 ## Ссылки на Mamba VPN
 
-- Пишите только `https://mamba-vpn.com/trial` (кнопка) без параметров. Метки `sat_zhurnal_<vc|dm>_<slug>` ставит сборка (eleventy.config.js, transform `mambaLinks`).
+- Пишите только `https://mamba-res.com/trial` (кнопка) без параметров. Метки `sat_zhurnal_<vc|dm>_<slug>` ставит сборка (eleventy.config.js, transform `mambaLinks`).
 - Ссылок на t.me/mamba_vpn_bot не ставить: имя бота — текстом `@mamba_vpn_bot`.
 - Перед выкладкой: `npm run check` → «ошибок 0».
 - slug после публикации не менять: по метке копится статистика.
 
 ## Факты о продукте (только эти)
 
-Mamba VPN: бот @mamba_vpn_bot, поддержка @mambavpnsupport, клиент Happ (своего приложения нет), VLESS (REALITY/xHTTP/gRPC), 140+ серверов, 20+ стран, до 10 устройств. Пробный период 3 дня за 10 ₽, затем 249 ₽/мес; 499 / 899 / 1299 ₽ за 3 / 6 / 12 мес. Оплата: СБП, «Мир», USDT, Telegram Stars. Не называть Mamba бесплатным. Перед выкладкой сверить цены на mamba-vpn.com/trial.
+Mamba VPN: бот @mamba_vpn_bot, поддержка @mambavpnsupport, клиент Happ (своего приложения нет), VLESS (REALITY/xHTTP/gRPC), 140+ серверов, 20+ стран, до 10 устройств. Пробный период 3 дня за 10 ₽, затем 249 ₽/мес; 499 / 899 / 1299 ₽ за 3 / 6 / 12 мес. Оплата: СБП, «Мир», USDT, Telegram Stars. Не называть Mamba бесплатным. Перед выкладкой сверить цены на mamba-res.com/trial.
 
 ## Юридические рамки
 

@@ -37,4 +37,4 @@ VPN на iPad настраивается так же, как на iPhone: уст
 
 ## Подписка для iPad
 
-Подписка Mamba VPN для Happ работает на iPhone, iPad, Mac, Android и Windows одновременно. [Пробный период — 3 дня за 10 ₽](https://mamba-vpn.com/trial). Как выбрать VPN для техники Apple — в статье [«VPN для iPhone»](/vpn-dlya-iphone/).
+Подписка Mamba VPN для Happ работает на iPhone, iPad, Mac, Android и Windows одновременно. [Пробный период — 3 дня за 10 ₽](https://mamba-res.com/trial). Как выбрать VPN для техники Apple — в статье [«VPN для iPhone»](/vpn-dlya-iphone/).

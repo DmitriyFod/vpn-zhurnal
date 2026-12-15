@@ -73,5 +73,5 @@ content:
         type: boolean
       - name: body
         label: Текст статьи
-        description: "Кнопку на Mamba VPN ставьте ссылкой https://mamba-vpn.com/trial — UTM-метки сайт добавит сам."
+        description: "Кнопку на Mamba VPN ставьте ссылкой https://mamba-res.com/trial — UTM-метки сайт добавит сам."
         type: rich-text

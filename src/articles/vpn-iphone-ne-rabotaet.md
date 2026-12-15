@@ -45,4 +45,4 @@ faq:
 
 ## Поддержка
 
-Если ничего не помогло, напишите в поддержку сервиса: модель iPhone, версия iOS, оператор, сервер. Поддержка Mamba VPN — @mambavpnsupport. Подписка Mamba VPN для Happ — [3 дня за 10 ₽](https://mamba-vpn.com/trial).
+Если ничего не помогло, напишите в поддержку сервиса: модель iPhone, версия iOS, оператор, сервер. Поддержка Mamba VPN — @mambavpnsupport. Подписка Mamba VPN для Happ — [3 дня за 10 ₽](https://mamba-res.com/trial).

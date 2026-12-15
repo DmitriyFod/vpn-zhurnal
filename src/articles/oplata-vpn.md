@@ -42,4 +42,4 @@ faq:
 
 ## Оплата Mamba VPN
 
-Mamba VPN принимает СБП, «Мир», USDT и Telegram Stars. Пробный период — 10 ₽ за 3 дня, дальше 249 ₽ в месяц. [Перейти к оплате](https://mamba-vpn.com/trial). Поддержка — @mambavpnsupport. Подробно об оплате подписки для Happ — [«Как оплатить Happ»](/happ-kak-oplatit/).
+Mamba VPN принимает СБП, «Мир», USDT и Telegram Stars. Пробный период — 10 ₽ за 3 дня, дальше 249 ₽ в месяц. [Перейти к оплате](https://mamba-res.com/trial). Поддержка — @mambavpnsupport. Подробно об оплате подписки для Happ — [«Как оплатить Happ»](/happ-kak-oplatit/).

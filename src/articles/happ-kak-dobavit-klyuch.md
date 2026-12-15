@@ -58,4 +58,4 @@ faq:
 
 ## Где взять ключ
 
-В Mamba VPN ссылка-подписка приходит в Telegram-боте @mamba_vpn_bot сразу после оплаты. [Пробный период — 3 дня за 10 ₽](https://mamba-vpn.com/trial).
+В Mamba VPN ссылка-подписка приходит в Telegram-боте @mamba_vpn_bot сразу после оплаты. [Пробный период — 3 дня за 10 ₽](https://mamba-res.com/trial).

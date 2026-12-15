@@ -47,4 +47,4 @@ faq:
 
 ## Подписка для Android
 
-Mamba VPN — подписка для Happ в боте @mamba_vpn_bot, до 10 устройств. [3 дня за 10 ₽](https://mamba-vpn.com/trial).
+Mamba VPN — подписка для Happ в боте @mamba_vpn_bot, до 10 устройств. [3 дня за 10 ₽](https://mamba-res.com/trial).

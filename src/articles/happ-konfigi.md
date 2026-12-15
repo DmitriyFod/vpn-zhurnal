@@ -47,4 +47,4 @@ faq:
 
 ## Где взять конфиги
 
-Конфиги выдают VPN-сервисы. Бесплатные конфиги из каналов работают недолго — разбираем почему в статье [«Бесплатные серверы для Happ»](/happ-besplatnye-servery/). В Mamba VPN вы получаете подписку со всеми конфигами в Telegram-боте @mamba_vpn_bot: VLESS с REALITY, xHTTP и gRPC. [Пробный период — 3 дня за 10 ₽](https://mamba-vpn.com/trial).
+Конфиги выдают VPN-сервисы. Бесплатные конфиги из каналов работают недолго — разбираем почему в статье [«Бесплатные серверы для Happ»](/happ-besplatnye-servery/). В Mamba VPN вы получаете подписку со всеми конфигами в Telegram-боте @mamba_vpn_bot: VLESS с REALITY, xHTTP и gRPC. [Пробный период — 3 дня за 10 ₽](https://mamba-res.com/trial).

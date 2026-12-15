@@ -49,4 +49,4 @@ faq:
 
 ## Подписка для iPhone
 
-Mamba VPN выдаёт подписку для Happ в Telegram-боте @mamba_vpn_bot: 140+ серверов, до 10 устройств. [Пробный период — 3 дня за 10 ₽](https://mamba-vpn.com/trial).
+Mamba VPN выдаёт подписку для Happ в Telegram-боте @mamba_vpn_bot: 140+ серверов, до 10 устройств. [Пробный период — 3 дня за 10 ₽](https://mamba-res.com/trial).

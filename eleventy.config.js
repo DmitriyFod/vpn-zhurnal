@@ -1,6 +1,6 @@
 // VPN Журнал: сборка статейника на Eleventy.
 // Статьи лежат в src/articles/*.md. Ссылки на Mamba VPN в текстах пишутся
-// без меток (https://mamba-vpn.com/trial), метки ставит transform ниже.
+// без меток (https://mamba-res.com/trial), метки ставит transform ниже.
 import site from "./src/_data/site.js";
 import rubrics from "./src/_data/rubrics.js";
 
@@ -22,7 +22,7 @@ export function utmLabel(url) {
 
 function mambaUrl(path, url) {
   const q = `utm_source=${site.host}&utm_medium=satellite&utm_campaign=${site.campaign}&utm_content=${utmLabel(url)}`;
-  return `https://mamba-vpn.com${path}?${q}`;
+  return `https://mamba-res.com${path}?${q}`;
 }
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -109,7 +109,7 @@ export default function (eleventyConfig) {
     if (!(this.page.outputPath || "").endsWith(".html")) return content;
     const url = this.page.url;
     content = content.replace(
-      /href=(["'])(?:https?:)?\/\/(?:www\.)?mamba-vpn\.com(\/[^"'?#]*)?(?:[?#][^"']*)?\1/gi,
+      /href=(["'])(?:https?:)?\/\/(?:www\.)?mamba-res\.com(\/[^"'?#]*)?(?:[?#][^"']*)?\1/gi,
       (_, q, path) => {
         // Кнопки ведут на /trial, ссылка на главную остаётся главной.
         const p = !path || path === "/" ? "/" : "/trial";

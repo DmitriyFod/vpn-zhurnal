@@ -7,7 +7,7 @@
 import html, os, re, sys
 from urllib.parse import parse_qsl, urlparse
 
-BASE = 'https://mamba-vpn.com'
+BASE = 'https://mamba-res.com'
 WHERE = {'vc': 'адрес <сайт>.vercel.app', 'dm': 'свой домен'}
 RETIRED = {'gp', 'gh'}          # были у копий на GitHub до 12.12.2026 — не использовать
 MAX_LABEL = 40
@@ -83,13 +83,13 @@ def check(root, host, site, code, where):
                 if nl in ('t.me', 'telegram.me') and p.path.strip('/').lower().startswith('mamba_vpn_bot'):
                     errors.append(f'{page}: ссылка на бота {url} — имя бота пишется текстом')
                     continue
-                if nl not in ('mamba-vpn.com', 'www.mamba-vpn.com'):
+                if nl not in ('mamba-res.com', 'www.mamba-res.com'):
                     continue
                 n += 1
                 if want is None:
                     errors.append(f'{page}: {page_err}')
                     continue
-                if p.scheme != 'https' or nl != 'mamba-vpn.com':
+                if p.scheme != 'https' or nl != 'mamba-res.com':
                     errors.append(f'{page}: адрес должен начинаться с {BASE} — {url}')
                 if p.path not in ('/trial', '/'):
                     notes.append(f'{page}: ссылка не на /trial и не на главную — {p.path}')

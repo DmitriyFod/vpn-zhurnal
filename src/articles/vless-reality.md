@@ -44,4 +44,4 @@ VLESS — это лёгкий протокол передачи данных и�
 
 ## VLESS Reality от Mamba VPN
 
-В подписке Mamba VPN есть серверы с REALITY, xHTTP и gRPC: 140+ серверов в 20+ странах. [Пробный период — 3 дня за 10 ₽](https://mamba-vpn.com/trial).
+В подписке Mamba VPN есть серверы с REALITY, xHTTP и gRPC: 140+ серверов в 20+ странах. [Пробный период — 3 дня за 10 ₽](https://mamba-res.com/trial).

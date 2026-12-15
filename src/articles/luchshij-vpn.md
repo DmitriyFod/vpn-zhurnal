@@ -59,4 +59,4 @@ faq:
 
 ## Выбор редакции: Mamba VPN
 
-Подписка в Telegram-боте @mamba_vpn_bot, подключение в бесплатном Happ. VLESS (REALITY, xHTTP, gRPC), 140+ серверов в 20+ странах, до 10 устройств. [Пробный период — 3 дня за 10 ₽](https://mamba-vpn.com/trial), дальше от 249 ₽ в месяц. Сравнить с бесплатными вариантами — [«Бесплатный VPN»](/besplatnyj-vpn/), по ценам — [«Платный VPN»](/platnyj-vpn/).
+Подписка в Telegram-боте @mamba_vpn_bot, подключение в бесплатном Happ. VLESS (REALITY, xHTTP, gRPC), 140+ серверов в 20+ странах, до 10 устройств. [Пробный период — 3 дня за 10 ₽](https://mamba-res.com/trial), дальше от 249 ₽ в месяц. Сравнить с бесплатными вариантами — [«Бесплатный VPN»](/besplatnyj-vpn/), по ценам — [«Платный VPN»](/platnyj-vpn/).

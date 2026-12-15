@@ -49,4 +49,4 @@ VPN-бот в Telegram — это способ купить VPN и получи�
 
 ## Пример: бот Mamba VPN
 
-Mamba VPN работает через бот @mamba_vpn_bot: подписка для Happ, VLESS (REALITY, xHTTP, gRPC), 140+ серверов в 20+ странах, до 10 устройств. Оплата через СБП, «Мир», USDT или Telegram Stars. [Пробный период — 3 дня за 10 ₽](https://mamba-vpn.com/trial). Пошаговое подключение — в статье [«Как подключить VPN через бота»](/kak-podklyuchit-vpn-bot/).
+Mamba VPN работает через бот @mamba_vpn_bot: подписка для Happ, VLESS (REALITY, xHTTP, gRPC), 140+ серверов в 20+ странах, до 10 устройств. Оплата через СБП, «Мир», USDT или Telegram Stars. [Пробный период — 3 дня за 10 ₽](https://mamba-res.com/trial). Пошаговое подключение — в статье [«Как подключить VPN через бота»](/kak-podklyuchit-vpn-bot/).

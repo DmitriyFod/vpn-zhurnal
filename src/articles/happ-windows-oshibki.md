@@ -45,4 +45,4 @@ faq:
 
 Установка с нуля описана в статье [«Happ на ПК»](/happ-na-pk/). Общие причины для всех устройств — в статье [«Happ не подключается»](/happ-ne-rabotaet/).
 
-Подписка Mamba VPN для Happ: [3 дня за 10 ₽](https://mamba-vpn.com/trial), дальше 249 ₽ в месяц.
+Подписка Mamba VPN для Happ: [3 дня за 10 ₽](https://mamba-res.com/trial), дальше 249 ₽ в месяц.

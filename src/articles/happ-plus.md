@@ -44,4 +44,4 @@ Happ Plus — это вторая версия клиента Happ в App Store,
 
 ## Подписка для Happ Plus
 
-Подписка Mamba VPN подходит к обеим версиям. Её выдаёт Telegram-бот @mamba_vpn_bot, одна подписка — до 10 устройств. [Пробный период — 3 дня за 10 ₽](https://mamba-vpn.com/trial).
+Подписка Mamba VPN подходит к обеим версиям. Её выдаёт Telegram-бот @mamba_vpn_bot, одна подписка — до 10 устройств. [Пробный период — 3 дня за 10 ₽](https://mamba-res.com/trial).
