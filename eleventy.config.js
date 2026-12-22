@@ -35,6 +35,8 @@ function translit(s) {
 
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets", "src/uploads": "uploads" });
+  // Файлы подтверждения Google и Яндекса: из static/ прямо в корень сайта.
+  eleventyConfig.addPassthroughCopy({ static: "/" });
   eleventyConfig.addWatchTarget("src/assets/");
 
   // Статьи: все опубликованные, новые сверху.
